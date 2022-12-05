@@ -1,5 +1,5 @@
 # Campaign Generator - Web Application
-Designed and developed by: Jordan Radibeau, Ryan Beach, Steffen Barr<br>
+Designed and developed by: Jordan Rabideau, Ryan Beach, Steffen Barr<br>
 Instructor: Stephen Zilora<br>
 ISTE-432 Database Application Development<br>
 
