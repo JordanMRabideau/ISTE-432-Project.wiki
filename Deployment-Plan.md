@@ -40,11 +40,11 @@ in your terminal.
 
 ## Front-End
 
-###Admins
-Open index.html from the admin repository and log in.
+### Admins
+Open index.html from the admin repository and log in.<br>
 Professor Zilora's log-in:
 * Member ID: 01
 * Password: zilora01
 
-###Clients / Voters
+### Clients / Voters
 Open index.html from the Front-End repository
