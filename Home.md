@@ -2,7 +2,8 @@
 Designed and developed by:
 * Jordan Radibeau
 * Ryan Beach
-* Steffen Barr<br>
+* Steffen Barr
+<br><br>
 Instructor: Stephen Zilora<br>
 ISTE-432 Database Application Development
 
