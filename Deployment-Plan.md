@@ -1,5 +1,16 @@
 Following is the steps for installation:
 
+## Database
+
+### Requirements
+* MySQL 8.0+
+
+### Setup
+The first step in installation is to download and setup the database. The database we used is MySQL 8.0 which can be found [here](https://dev.mysql.com/downloads/installer/). After downloading the appropriate MySQL installation, follow the steps in the downloaded wizard to complete your MySQL installation. 
+
+After MySQL has been installed, download and run the following SQL [script](https://github.com/JordanMRabideau/ISTE-432-Project/blob/main/dump/create_databasev8.sql).
+
+
 ## API
 
 ### Requirements
