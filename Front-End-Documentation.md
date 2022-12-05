@@ -20,6 +20,9 @@ The front end of this application allows for user interaction including but not 
 * Viewing and completing a campaign ballot
 * Viewing candidate information
 
+## In-depth Overview
+Implementation and page-by-page descriptions.
+
 ### Implementation and languages:
 HTML, CSS, JavaScript, jQuery: modal, csv, ui.
 
