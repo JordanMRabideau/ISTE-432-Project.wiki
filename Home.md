@@ -1,6 +1,6 @@
 # Campaign Generator
 Designed and developed by:
-* Jordan Radibeau
+* Jordan Rabideau
 * Ryan Beach
 * Steffen Barr
 <br><br>
