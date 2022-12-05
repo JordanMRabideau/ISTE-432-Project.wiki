@@ -2,10 +2,10 @@ Following is the steps for installation:
 
 ## API
 
-## Requirements
+### Requirements
 * Node.js
 
-## Setup
+### Setup
 Once the database has been initialized and populated with data, pull down a copy of the API code found [here](https://github.com/JordanMRabideau/ISTE-432-Project). While in the API's root directory, install all dependencies by running
 ```bash
 npm i
@@ -14,6 +14,14 @@ npm i
 Create a .env file with the following format:
 ```env
 STATUS=DEVELOPMENT
-PORT=******
-PASSWORD=******
+HOST=<<The database host, defaults to 'localhost'>>
+USER=<<Your database username, defaults to 'root'>>
+PORT=<<The port you'd like the server to run on, defaults to 3000>>
+PASSWORD=<<Your MySql password>>
 ```
+
+Once your .env file has been created, run
+```bash
+npm run start
+```
+in your terminal.
