@@ -2,7 +2,7 @@
 Our API is a Node.js server with Express.js
 
 ## Getting started
-Instructions on running the application can be found [here].(https://github.com/JordanMRabideau/ISTE-432-Project/wiki/Deployment-Plan)
+Instructions on running the application can be found [here](https://github.com/JordanMRabideau/ISTE-432-Project/wiki/Deployment-Plan).
 
 ## File structure
 ### API
