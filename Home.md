@@ -1,11 +1,10 @@
 # Campaign Generator
+Instructor: Stephen Zilora<br>
+ISTE-432 Database Application Development<br>
 Designed and developed by:
 * Jordan Rabideau
 * Ryan Beach
 * Steffen Barr
-<br><br>
-Instructor: Stephen Zilora<br>
-ISTE-432 Database Application Development
 
 ### Links to our documentation:<br>
 [Database Documentation](https://github.com/JordanMRabideau/ISTE-432-Project/wiki/Database-Documentation)<br>
