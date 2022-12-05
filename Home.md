@@ -3,7 +3,7 @@ Designed and developed by:
 * Jordan Radibeau
 * Ryan Beach
 * Steffen Barr
-Instructor: Stephen Zilora<br>
+<br><br>Instructor: Stephen Zilora<br>
 ISTE-432 Database Application Development<br>
 
 ## The following are the links to our documentation:<br>
