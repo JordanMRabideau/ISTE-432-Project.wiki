@@ -12,12 +12,12 @@ npm i
 ```
 
 Create a .env file with the following format:
-```env
+```
 STATUS=DEVELOPMENT
-HOST=<<The database host, defaults to 'localhost'>>
-USER=<<Your database username, defaults to 'root'>>
-PORT=<<The port you'd like the server to run on, defaults to 3000>>
-PASSWORD=<<Your MySql password>>
+HOST=**The database host, defaults to 'localhost'**
+USER=**Your database username, defaults to 'root'**
+PORT=**The port you'd like the server to run on, defaults to 3000**
+PASSWORD=**Your MySql password**
 ```
 
 Once your .env file has been created, run
