@@ -8,4 +8,16 @@ Instructions on running the application can be found [here](https://github.com/J
 ### API
 In the API directory, you will find controllers, models, and routes. 
 * The controllers directory contains the campaign controller, which handles interactions with the MySql database
-* 
+* Models contains db.js, which establishes a connection to the database
+* Routes contains the campaign routes, which handles requests from the client and passes them to the controller
+
+### Dump
+The dump directory contains sql scripts to initialize the database, as well as populate them with initial data
+
+## Dependencies
+The API relies on the following dependencies to function:
+* body-parser: Parses requests that are sent from the client
+* cors: Allows us to bypass cors policy for local development and hosting
+* dotenv: Allows for the use of environment variables
+* express: Handles routing
+* mysql2: Facilitates communication between node server and mysql database
